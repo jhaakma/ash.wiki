@@ -2,7 +2,7 @@ Ashfall Survival Hardcore (A.S.H) is a total conversion mod for use with Ashfall
 
 ## Key Concepts
 * **Lonely:** NPC encounters should be exceedingly rare.
-* **Scarce:** finding supplies, food etc should be a constant concern.
+* **Scarce:** Finding supplies, food etc should be a constant concern.
 * **Brutal:** Ashfall sits at the core of this. If an idea does not fit with existing Ashfall mechanics it is not suitable for ASH.
-* **Dynamic:** If a change can be accomplished dynamically, then it should be done that way. MWSE can make changes to thousands of objects in a few lines of code. It is almost always more efficient than editing manually.
+* **Dynamic:** The vast majority of changes are accomplished through dynamic scripts and mesh/texture replacers. These allow us to make sweeping changes that affect all of Vvardenfell with minimal effort, taking advantage of the existing world as much as possible.
 * **Lore Friendly:** This mod takes place in an alternate timeline where the Nerevarine failed. This mod must be as lore-friendly as possible given this departure from official history. 
