@@ -29,15 +29,15 @@ _Found in the abandoned shack. The shack should be derelict and something of a s
 # Books
 Books encompass all texts and folios, such as diaries and dosiers.
 ## Worn Diary (ASH_Diary_1_Rielle)
-Entry 45
+Entry 45 <BR>
 It’s getting tough. Talks of ashlanders hitting caravans and supply routes up north. It’s not been good for business to say the least. Sugar-lips says she smells opportunity, but she always thinks there’s profit to be made. Thing is, this time, it’s going to be skin off my back. She insists on holding out for a while longer to see how it plays out, saying careers as highwaymen could be profitable with less troops on the roads.
 I think she’s missing out on the fact that there are less troops on the roads to protect US. Soon, those caravan raids are going to turn into city raids, and then us. I’ve got to try to convince her to get out of here. Ships are leaving every day, but with the worsening blight, many are turned away for fears of it spreading.
 
-Entry 46
+Entry 46 <BR>
 I never thought it would get this bad. Talks of blight were always a big thing up north in the ashlands, but Balmora was easy living. It had all the creature comforts of any town up in High Rock (not as nice of course). Now it’s constant stress, with the curfew and the fear that some of those council club guys won’t barge in and stab someone. I swear they’re getting bolder. It started with them getting nastier with visitors up near the city entrance and shaking them down, but they’ve now taken to picking fights in the open and trashing buildings.
 Balmora isn’t a city for outlanders anymore, and it’s only a matter of time before the South Wall goes up in flames. 
 
-Entry 47
+Entry 47 <BR>
 My contacts have closed off contact it seems. The guards say they’re too busy and my friend in the Imperial Commission isn’t returning my correspondence. Worst of all, the Hlaalu councillors have ignored the uptake in violence. 
 By now, I’m begging Sugar-lips every day to just smuggle us off this gods-forsaken island, but she insists on staying. I have no idea what has gotten into her to think there is anything for us here; the Legion has left and the guards have forgotten about protecting outlanders. If she isn’t going to leave, I have to go on my own, so be it. With or without my contacts and tricks, I have to leave.
 
