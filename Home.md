@@ -1,6 +1,6 @@
 # A.S.H. (Ashfall Survival Hardcore)
 
-Ashfall Survival Hardcore (A.S.H) is a total conversion mod for use with Ashfall. The Nerevarine failed, Dagoth has taken over Vvardenfell. Survivors are few and far between. It's you against the hordes of ash creatures, struggling to survive.
+ASH is a total conversion mod for use with Ashfall. The Nerevarine failed, Dagoth has taken over Vvardenfell. Survivors are few and far between. It's you against the hordes of ash creatures, struggling to survive.
 
 ## Key Concepts
 
