@@ -33,6 +33,7 @@ Adv* ancement mechanics
 * Block equipment slots
 * Add buffs/debuffs
 * Implement removal mechanic
+
 # Sanity
 As your corprus progresses, you will find it harder to maintain your sanity. As your sanity degrades, you will start suffering from vivid nightmares which will make it very difficult to get a good night’s sleep. You will also begin suffering from auditory and visual hallucinations that make it difficult to tell what is reality. Eventually, you will begin performing involuntary actions, such as falling to the ground and praying to Dagoth Ur, grabbing your head etc.
 
@@ -51,3 +52,9 @@ Become more sane by performing the following actions:
 * Create shaders, sound effects for hallucinations
 * Play animations on player
 * Guarskin drum perform mechanic
+
+# Scarcity
+
+* Dynamically remove all notes from the world (Endoran will replace them with custom ones).
+* Remove 80% of food, equipment etc placed in the world
+* Filter removal against ASH plugin
