@@ -2,7 +2,8 @@
 **Location Encounter**: Anything that places a set piece or location in the game should be considered a location encounter. These can include finding dead bodies or item caches.
 
 **NPC Encounter**: Any idea involving a living NPC should be considered an NPC encounter.
-Plot Encounter: Ideas involving placing narrative and story supplements like notes should be considered plot encounters.
+
+**Plot Encounter:** Ideas involving placing narrative and story supplements like notes should be considered plot encounters.
 
 ## List of ideas:
 
@@ -43,6 +44,9 @@ St. Olms’ statue can be found lodged somewhere in the Molag Amur region, flung
 The Poet, the now-mortal aspect of Vivec, can be found in Koal Cave, and give the player some background information (á la M’aiq the liar and the all-knowing vortugant from Half Life 2; nothing integral or essential, just a nice one-off encounter/easter egg)
 
 ### Location Encounter: 
-An Abandoned Shack is renovated with a brief note with a few details related to the main plot of the overhaul (maybe a quick recap)and the author saying they were going to try and make it to the mainland. Just a few nonstocking supplies supplies, but storage, some books and renovated exterior to not draw attention from the shoreline or Gnaar Mok
+An Abandoned Shack is renovated with a brief note with a few details related to the main plot of the overhaul (maybe a quick recap) and the author saying they were going to try and make it to the mainland. Just a few nonstocking supplies supplies, but storage, some books and renovated exterior to not draw attention from the shoreline or Gnaar Mok
+
+### Location Encounter
+Deep within the ruined underworks of Vivec's Foreign Quarter, almost capsized from the blast of Baar Dau's fury, is a small shrine to the Prophet Dreamer who terrorised the n'wah and heathen denizens of Vivec city up until their capture and execution by the Order of the Watch. The site is something of a small pilgrimage for the Sixth House faithful, with high-quality examples of dunmer craftsmanship given as offerings. Of course, the shrine also has a sizable staff, with its caretakers more than glad to deal with any looting prospectors.
 
 
